@@ -1,0 +1,856 @@
+
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #080808;
+    color: #fff;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    width: 100%;
+    padding: 22px 7%;
+    background: #101010;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #D4AF37;
+}
+
+.logo h1 {
+    font-size: 30px;
+    letter-spacing: 2px;
+    color: #fff;
+}
+
+.logo span {
+    color: #D4AF37;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #D4AF37;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 650px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 50px 20px;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.85)),
+    url("../images/tupac.jpg");
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero-content h3 {
+    color: #D4AF37;
+    font-size: 18px;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.hero-content h1 {
+    font-size: 75px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 span {
+    color: #D4AF37;
+}
+
+.hero-content h2 {
+    font-size: 20px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.hero-content p {
+    color: #ddd;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 30px;
+
+    background: #D4AF37;
+    color: #000;
+
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #fff;
+    transform: translateY(-4px);
+}
+
+/* =========================
+   PRESENTATION
+========================= */
+
+.presentation {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.presentation h2 {
+    color: #D4AF37;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.presentation p {
+    max-width: 850px;
+    margin: auto;
+    color: #ccc;
+    font-size: 17px;
+    line-height: 2;
+}
+
+/* =========================
+   FEATURED SECTION
+========================= */
+
+.featured {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.featured > h2 {
+    color: #D4AF37;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.featured-content {
+    min-height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+    url("../images/tupac.jpg") center/cover;
+
+    border: 1px solid #D4AF37;
+    border-radius: 8px;
+}
+
+.featured-text {
+    max-width: 650px;
+    padding: 40px;
+}
+
+.featured-text h3 {
+    color: #D4AF37;
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.featured-text p {
+    color: #eee;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 30px 15px;
+    background: #101010;
+    text-align: center;
+    border-top: 1px solid #D4AF37;
+}
+
+footer p {
+    color: #aaa;
+    margin: 8px;
+    font-size: 14px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    header {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-content h1 {
+        font-size: 55px;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-content h2 {
+        font-size: 15px;
+    }
+
+    .hero-content h3 {
+        font-size: 13px;
+    }
+
+    .presentation h2,
+    .featured > h2 {
+        font-size: 24px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+}
+
+
+/* BIOGRAPHIE */
+
+.bio-intro {
+    text-align: center;
+    padding: 70px 20px 40px;
+}
+
+.bio-intro h2 {
+    color: #D4AF37;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.bio-intro p {
+    color: #ccc;
+    line-height: 1.8;
+}
+
+/* GRID */
+
+.bio-container {
+    padding: 40px 7%;
+}
+
+.bio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* CARD */
+
+.bio-card {
+    background: #141414;
+    border: 1px solid #333;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.bio-card:hover {
+    transform: translateY(-8px);
+    border-color: #D4AF37;
+    box-shadow: 0 8px 25px rgba(212,175,55,0.15);
+}
+
+.bio-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.bio-info {
+    padding: 25px;
+}
+
+.bio-info h3 {
+    color: #D4AF37;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.bio-info span {
+    display: block;
+    color: #aaa;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.bio-info p {
+    color: #ccc;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .bio-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .bio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bio-intro h2 {
+        font-size: 24px;
+    }
+}
+
+/* PAGE CARRIERE */
+
+.carriere-intro {
+    text-align: center;
+    padding: 75px 20px 45px;
+}
+
+.carriere-intro h1 {
+    color: #D4AF37;
+    font-size: 38px;
+    margin-bottom: 20px;
+    letter-spacing: 3px;
+}
+
+.carriere-intro p {
+    color: #ccc;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+}
+
+.carriere-container {
+    padding: 40px 7%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.carriere-card {
+    display: flex;
+    background: #141414;
+    border: 1px solid #333;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.carriere-card:hover {
+    transform: translateY(-6px);
+    border-color: #D4AF37;
+    box-shadow: 0 8px 25px rgba(212, 175, 55, 0.15);
+}
+
+.carriere-card img {
+    width: 40%;
+    min-height: 230px;
+    object-fit: cover;
+}
+
+.carriere-info {
+    padding: 22px;
+}
+
+.carriere-info h2 {
+    color: #D4AF37;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.carriere-info span {
+    display: block;
+    color: #aaa;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.carriere-info p {
+    color: #ccc;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+    .carriere-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    .carriere-card {
+        flex-direction: column;
+    }
+
+    .carriere-card img {
+        width: 100%;
+        height: 230px;
+    }
+
+    .carriere-intro h1 {
+        font-size: 27px;
+    }
+}
+
+/* PAGE ALBUMS */
+
+.albums-intro {
+    text-align: center;
+    padding: 75px 20px 45px;
+}
+
+.albums-intro h1 {
+    color: #D4AF37;
+    font-size: 36px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.albums-intro p {
+    color: #ccc;
+    line-height: 1.8;
+}
+
+.albums-container {
+    padding: 40px 7%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.album-card {
+    background: #141414;
+    border: 1px solid #333;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: 0.4s;
+    text-align: center;
+}
+
+.album-card:hover {
+    transform: translateY(-8px);
+    border-color: #D4AF37;
+    box-shadow: 0 8px 25px rgba(212, 175, 55, 0.15);
+}
+
+.album-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.album-info {
+    padding: 20px 12px;
+}
+
+.album-info h2 {
+    color: #D4AF37;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.album-info p {
+    color: #ddd;
+    margin-bottom: 10px;
+}
+
+.album-info span {
+    color: #aaa;
+    font-size: 14px;
+}
+
+@media (max-width: 1000px) {
+    .albums-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .albums-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .albums-container {
+        grid-template-columns: 1fr;
+    }
+
+    .albums-intro h1 {
+        font-size: 25px;
+    }
+}
+
+/* PAGE GALERIE */
+
+.galerie-intro {
+    text-align: center;
+    padding: 75px 20px 45px;
+}
+
+.galerie-intro h1 {
+    color: #D4AF37;
+    font-size: 36px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.galerie-intro p {
+    color: #ccc;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+}
+
+.galerie-container {
+    padding: 40px 7%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.galerie-item {
+    position: relative;
+    height: 300px;
+    overflow: hidden;
+    border: 1px solid #333;
+    border-radius: 8px;
+    background: #141414;
+}
+
+.galerie-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.galerie-item:hover img {
+    transform: scale(1.08);
+}
+
+.galerie-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 15px;
+    background: linear-gradient(transparent, rgba(0,0,0,0.95));
+}
+
+.galerie-caption h2 {
+    color: #D4AF37;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.galerie-caption p {
+    color: #fff;
+    font-size: 14px;
+}
+
+.galerie-item:hover {
+    border-color: #D4AF37;
+}
+
+@media (max-width: 900px) {
+    .galerie-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .galerie-container {
+        grid-template-columns: 1fr;
+    }
+
+    .galerie-intro h1 {
+        font-size: 25px;
+    }
+}
+
+.videos-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 40px 15%;
+}
+
+/* PAGE VIDEOS */
+
+.video-intro {
+    text-align: center;
+    padding: 75px 20px 45px;
+}
+
+.video-intro h1 {
+    color: #D4AF37;
+    font-size: 36px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.video-intro p {
+    color: #ccc;
+    line-height: 1.8;
+}
+
+.videos-container {
+    padding: 40px 7%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+}
+
+.video-item {
+    background: #141414;
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 15px;
+    transition: 0.3s;
+}
+
+.video-item:hover {
+    border-color: #D4AF37;
+    transform: translateY(-5px);
+}
+
+.video-item h2 {
+    color: #D4AF37;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.video-item iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    display: block;
+    border-radius: 5px;
+}
+
+@media (max-width: 700px) {
+    .videos-container {
+        grid-template-columns: 1fr;
+    }
+
+    .video-intro h1 {
+        font-size: 26px;
+    }
+}
+
+.video-thumbnail {
+    width: 100%;
+    max-width: 500px;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+/* =========================
+   PAGE CONTACT
+========================= */
+
+.contact-intro {
+    text-align: center;
+    padding: 80px 20px 45px;
+    background: linear-gradient(to bottom, #1a1a1a, #080808);
+}
+
+.contact-intro h1 {
+    color: #D4AF37;
+    font-size: 40px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.contact-intro p {
+    color: #ccc;
+    line-height: 1.8;
+}
+
+/* SECTION CONTACT */
+
+.contact-section {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 45px;
+    padding: 60px 8%;
+    background: #080808;
+}
+
+/* INFORMATIONS */
+
+.contact-info {
+    padding: 30px;
+}
+
+.contact-info h2 {
+    color: #D4AF37;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.contact-info p {
+    color: #bbb;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.contact-info h3 {
+    color: #D4AF37;
+    margin-top: 35px;
+    letter-spacing: 2px;
+}
+
+/* FORMULAIRE */
+
+.contact-form {
+    background: #151515;
+    padding: 35px;
+    border: 1px solid #333;
+    border-radius: 12px;
+}
+
+.contact-form h2 {
+    color: #D4AF37;
+    margin-bottom: 30px;
+    font-size: 23px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    color: #ddd;
+    margin-bottom: 10px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 14px;
+    background: #080808;
+    border: 1px solid #444;
+    border-radius: 6px;
+    color: white;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #D4AF37;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 15px;
+    background: #D4AF37;
+    color: #080808;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #fff;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+    .contact-section {
+        grid-template-columns: 1fr;
+        padding: 40px 5%;
+    }
+
+    .contact-intro h1 {
+        font-size: 28px;
+    }
+
+    .contact-form {
+        padding: 25px;
+    }
+}
